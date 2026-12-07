@@ -1,0 +1,34 @@
+{
+  "slug": "riffside-mobile-consult",
+  "name": "مشاورهٔ شناور موبایل وردپرس",
+  "summary": "دکمهٔ تماس و پیام‌رسان‌ها را روی موبایل نمایش می‌دهد.",
+  "features": [
+    "لینک فرم و کانال‌های پیام‌رسان قابل تنظیم",
+    "پشتیبانی از راست‌به‌چپ",
+    "نمایش تا عرض ۸۰۰ پیکسل"
+  ],
+  "requires": "WordPress 6.0+ and PHP 7.4+",
+  "asset_pattern": "riffside-mobile-consult-*.zip",
+  "translations": {
+    "fa": {
+      "title": "مشاورهٔ شناور موبایل وردپرس",
+      "description": "دکمهٔ تماس و پیام‌رسان‌ها را روی موبایل نمایش می‌دهد.",
+      "requirements": "WordPress 6.0 و PHP 7.4 یا بالاتر",
+      "features": [
+        "لینک فرم و کانال‌های پیام‌رسان قابل تنظیم",
+        "پشتیبانی از راست‌به‌چپ",
+        "نمایش تا عرض ۸۰۰ پیکسل"
+      ]
+    },
+    "en": {
+      "title": "Riffside Mobile Consult for WordPress",
+      "description": "Show a floating contact and messaging button on mobile.",
+      "requirements": "WordPress 6.0+ and PHP 7.4+",
+      "features": [
+        "Configurable form and messaging links",
+        "Right-to-left layout",
+        "Visible at widths of up to 800 px"
+      ]
+    }
+  }
+}
